@@ -1,5 +1,7 @@
 - [GitCraft](Home)
 - [Быстрый старт](Quickstart)
+- [Полные операции](Operations)
+- [Сессии и cleanup](Session-lifecycle)
 - [Архитектура](Architecture)
 - [Экспорт и policy](Export-and-policy)
 - [Конфигурация](Configuration)
@@ -10,3 +12,4 @@
 - [Безопасность](Security)
 - [Recovery и backup](Recovery)
 - [Диагностика](Troubleshooting)
+- [Chromium acceptance](Browser-acceptance)
