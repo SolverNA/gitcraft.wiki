@@ -14,4 +14,4 @@
 - [Диагностика](Troubleshooting)
 
 - [Chromium acceptance](Browser-acceptance)
-- [Poller activation acceptance](Poller-activation-acceptance)
+- [Poller / boot / maintenance acceptance](Poller-activation-acceptance)

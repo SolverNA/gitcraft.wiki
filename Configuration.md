@@ -1,6 +1,6 @@
 # Локальная конфигурация
 
-`/etc/gitcraft/config/agent.yml` — обычный YAML. UI изменяет те же валидируемые настройки; агент не зависит от панели. Первоначальные секреты находятся отдельно в root-owned `/etc/gitcraft/secrets.env` (https://github.com/SolverNA/gitcraft/blob/4f3faf68d638d225e785c4cd62263987cf78a4ab/docs/wiki/0600), systemd передает их через окружение. После установки все настройки доступны в `/operations`, а новые credentials задаются write-only формой в private `local-secrets.json` (0600, owned service UID) рядом с agent.yml. Пароль не добавляется в YAML/preview. См. [Полные операции](Operations).
+`/etc/gitcraft/config/agent.yml` — обычный YAML. UI изменяет те же валидируемые настройки; агент не зависит от панели. Первоначальные секреты находятся отдельно в root-owned `/etc/gitcraft/secrets.env` (https://github.com/SolverNA/gitcraft/blob/a97c1a2995934b7b227555ef579068b6c345e205/docs/wiki/0600), systemd передает их через окружение. После установки все настройки доступны в `/operations`, а новые credentials задаются write-only формой в private `local-secrets.json` (0600, owned service UID) рядом с agent.yml. Пароль не добавляется в YAML/preview. См. [Полные операции](Operations).
 
 ```yaml
 repository:

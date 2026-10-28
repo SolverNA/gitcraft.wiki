@@ -27,4 +27,4 @@ GitCraft отделяет **одобренные настройки** от **и�
 
 ## Проверенная приемка
 
-[Chromium: сценарии и границы](Browser-acceptance). [HTTP init → автоматический poller → следующий merge](Poller-activation-acceptance). Исходники [4f3faf6](https://github.com/SolverNA/gitcraft/tree/4f3faf68d638d225e785c4cd62263987cf78a4ab).
+[Chromium: сценарии и границы](Browser-acceptance). [HTTP init → poller, Minecraft boot-политика и persistent maintenance](Poller-activation-acceptance). Исходники [a97c1a2](https://github.com/SolverNA/gitcraft/tree/a97c1a2995934b7b227555ef579068b6c345e205).
