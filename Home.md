@@ -27,4 +27,4 @@ GitCraft отделяет **одобренные настройки** от **и�
 
 ## Проверенная приемка
 
-[Настоящий Chromium: сценарии и внешние границы](Browser-acceptance). Публикация соответствует исходникам [b2692d7](https://github.com/SolverNA/gitcraft/tree/b2692d7d52e0ec2b57ecf9cb2969ab03256c06c2).
+[Chromium: сценарии и границы](Browser-acceptance). [HTTP init → автоматический poller → следующий merge](Poller-activation-acceptance). Исходники [4f3faf6](https://github.com/SolverNA/gitcraft/tree/4f3faf68d638d225e785c4cd62263987cf78a4ab).

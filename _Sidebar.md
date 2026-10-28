@@ -12,4 +12,6 @@
 - [Безопасность](Security)
 - [Recovery и backup](Recovery)
 - [Диагностика](Troubleshooting)
+
 - [Chromium acceptance](Browser-acceptance)
+- [Poller activation acceptance](Poller-activation-acceptance)

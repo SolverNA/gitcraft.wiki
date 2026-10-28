@@ -38,7 +38,7 @@
 
 ## Проверяемый launcher и явная инициализация
 
-Перед любым deploy, включая unchanged commit и fresh bootstrap, unit проверяется по структурированным `busctl --json=short`/systemd ExecStartEx данным: точный WorkingDirectory, один direct Java launch и единственный literal `-jar` target, совпадающий с engine pin. Переменные (`$JAVA_OPTS`), wrappers, несколько команд, `@argfiles`, неподдерживаемые flags и неоднозначный argv отвергаются до stop/apply. Нужен поддерживаемый system bus/ExecStartEx; текстовый вывод не считается безопасным fallback.
+Перед любым deploy, включая unchanged commit и fresh bootstrap, unit проверяется по структурированным `busctl --json=short`/systemd ExecStartEx данным: точный WorkingDirectory, один direct Java launch и единственный literal `-jar` target, совпадающий с engine pin. Переменные (https://github.com/SolverNA/gitcraft/blob/4f3faf68d638d225e785c4cd62263987cf78a4ab/docs/wiki/`$JAVA_OPTS`), wrappers, несколько команд, `@argfiles`, неподдерживаемые flags и неоднозначный argv отвергаются до stop/apply. Нужен поддерживаемый system bus/ExecStartEx; текстовый вывод не считается безопасным fallback.
 
 Fresh template использует explicit `ExecStart=/usr/bin/java -Xms1G -Xmx2G -jar server.jar nogui`. Старые env-based units не переписываются автоматически: владелец отдельно проверяет и мигрирует launcher при системной установке/обслуживании. Панель выбирает уже установленный service, не создает arbitrary unit.
 

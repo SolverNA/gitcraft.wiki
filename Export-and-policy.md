@@ -35,7 +35,7 @@
 
 Для известного источника `source.provider` может быть `direct` или `modrinth`, а поле metadata `url` содержит настоящий credential-free HTTPS URL этого точного файла. Для автообновления Modrinth также нужны `project`, `minecraft`, `loader`, `channel: release`. Проверьте источник и совместимость сами. Не кладите токены в URL.
 
-Export формирует `requirements/engine.json` (объект), `plugins.json` (`plugins` array), `mods.json` (`mods` array). Их `pinned` содержит `version`, `sha256` и либо `url`, либо `transfer: true`. Transfer pin устанавливается только после отдельного импорта байтов и receipt в кеш.
+Export формирует `requirements/engine.json` (https://github.com/SolverNA/gitcraft/blob/4f3faf68d638d225e785c4cd62263987cf78a4ab/docs/wiki/объект), `plugins.json` (`plugins` array), `mods.json` (`mods` array). Их `pinned` содержит `version`, `sha256` и либо `url`, либо `transfer: true`. Transfer pin устанавливается только после отдельного импорта байтов и receipt в кеш.
 
 ## Общая policy
 
